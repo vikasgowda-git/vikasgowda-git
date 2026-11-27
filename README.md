@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there 👋, I'm Vikas Gowda
 
-<!--
-**vikasgowda-git/vikasgowda-git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Aspiring Software Developer | Python Developer | AI & Data Science Enthusiast
 
-Here are some ideas to get you started:
+🌱 I'm currently learning **Python, Data Structures & Algorithms, SQL, and AI Engineering.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔭 Exploring how to build real-world applications using Python and AI.
+
+💡 Interested in problem-solving, software development, data analytics, and system design.
+
+🧠 Currently practicing coding challenges and improving my problem-solving skills on LeetCode.
+
+🛠️ Building projects to turn ideas into practical applications.
+
+### 🧰 Tech Stack & Tools
+
+- **Languages:** Python, SQL
+- **Libraries:** NumPy, Pandas, Matplotlib
+- **Database:** MySQL, PostgreSQL
+- **Tools:** Git, GitHub, VS Code
+- **Currently Exploring:** AI Engineering, System Design
+
+### 📌 What I'm Working On
+- Strengthening my Python and DSA fundamentals.
+- Learning AI engineering and building AI applications.
+- Exploring backend development and system design.
+- Building practical projects.
+
+### 🤝 Let's Connect!
+
+- GitHub: [@vikasgowda-git](https://github.com/vikasgowda-git)
+
+---
+
+⭐ *Learning every day, building consistently, and growing one project at a time!*
